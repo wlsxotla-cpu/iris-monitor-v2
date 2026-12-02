@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 18:54 KST",
+  "updated_at": "2026-12-03 01:45 KST",
   "tabs": [
     "접수예정",
     "접수중"
@@ -9,16 +9,16 @@
       "tab": "접수예정",
       "page_num": 1,
       "org": "기후에너지환경부",
-      "agency": "한국에너지기술평가원",
-      "title": "2027년 한-스페인 에너지국제공동연구사업신규지원대상 연구개발과제 공고",
-      "ancm_no": "기후에너지환경부 공고 제2026-1064호",
-      "ancm_date": "2026-11-26",
+      "agency": "한국에너지공단",
+      "title": "2026년도 4차 「전력정보화 및 정책지원사업 (재생에너지 분야)」 과제 공고",
+      "ancm_no": "기후에너지환경부 공고 제2026 - 1081호",
+      "ancm_date": "2026-12-03",
       "status": "공고예고",
-      "type": "자유공모",
+      "type": "지정공모",
       "detail_url": null,
-      "raw_link": "f_bsnsAncmBtinSituListForm_view('024937','ancmPre'); return false;",
+      "raw_link": "f_bsnsAncmBtinSituListForm_view('025077','ancmPre'); return false;",
       "attachments": [],
-      "ancm_id": "024937",
+      "ancm_id": "025077",
       "ancm_prg": "ancmPre"
     },
     {
@@ -67,6 +67,22 @@
       "raw_link": "f_bsnsAncmBtinSituListForm_view('024977','ancmIng'); return false;",
       "attachments": [],
       "ancm_id": "024977",
+      "ancm_prg": "ancmIng"
+    },
+    {
+      "tab": "접수중",
+      "page_num": 1,
+      "org": "기후에너지환경부",
+      "agency": "한국에너지기술평가원",
+      "title": "2027년 한-스페인 에너지국제공동연구사업신규지원대상 연구개발과제 공고",
+      "ancm_no": "기후에너지환경부 공고 제2026-1064호",
+      "ancm_date": "2026-11-26",
+      "status": "공고접수중",
+      "type": "자유공모",
+      "detail_url": null,
+      "raw_link": "f_bsnsAncmBtinSituListForm_view('024937','ancmIng'); return false;",
+      "attachments": [],
+      "ancm_id": "024937",
       "ancm_prg": "ancmIng"
     },
     {
@@ -199,7 +215,7 @@
     },
     {
       "tab": "접수중",
-      "page_num": 1,
+      "page_num": 2,
       "org": "과학기술정보통신부",
       "agency": "한국연구재단",
       "title": "2027년도 1차 개인기초연구(신진연구(유형B)) 신규과제 공모",
