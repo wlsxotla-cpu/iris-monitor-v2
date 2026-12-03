@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 01:45 KST",
+  "updated_at": "2026-12-04 05:58 KST",
   "tabs": [
     "접수예정",
     "접수중"
@@ -8,17 +8,33 @@
     {
       "tab": "접수예정",
       "page_num": 1,
-      "org": "기후에너지환경부",
-      "agency": "한국에너지공단",
-      "title": "2026년도 4차 「전력정보화 및 정책지원사업 (재생에너지 분야)」 과제 공고",
-      "ancm_no": "기후에너지환경부 공고 제2026 - 1081호",
-      "ancm_date": "2026-12-03",
+      "org": "다부처",
+      "agency": "범부처재생의료기술개발사업단",
+      "title": "TEST",
+      "ancm_no": "제2026-02호",
+      "ancm_date": "2026-12-04",
       "status": "공고예고",
-      "type": "지정공모",
+      "type": "품목지정공모",
       "detail_url": null,
-      "raw_link": "f_bsnsAncmBtinSituListForm_view('025077','ancmPre'); return false;",
+      "raw_link": "f_bsnsAncmBtinSituListForm_view('025038','ancmPre'); return false;",
       "attachments": [],
-      "ancm_id": "025077",
+      "ancm_id": "025038",
+      "ancm_prg": "ancmPre"
+    },
+    {
+      "tab": "접수예정",
+      "page_num": 1,
+      "org": "과학기술정보통신부",
+      "agency": "한국연구재단",
+      "title": "2027년도 국산양자컴퓨터 그랜드제조챌린지사업",
+      "ancm_no": "NR_2026_093",
+      "ancm_date": "2026-12-04",
+      "status": "공고예고",
+      "type": "품목지정공모",
+      "detail_url": null,
+      "raw_link": "f_bsnsAncmBtinSituListForm_view('024837','ancmPre'); return false;",
+      "attachments": [],
+      "ancm_id": "024837",
       "ancm_prg": "ancmPre"
     },
     {
@@ -52,6 +68,38 @@
       "attachments": [],
       "ancm_id": "017852",
       "ancm_prg": "ancmPre"
+    },
+    {
+      "tab": "접수중",
+      "page_num": 1,
+      "org": "다부처",
+      "agency": "정보통신산업진흥원",
+      "title": "2026년 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고(응용 제품 AX R&D)",
+      "ancm_no": "산업통상부 공고 제2026-731호",
+      "ancm_date": "2026-12-03",
+      "status": "공고접수중",
+      "type": "지정공모",
+      "detail_url": null,
+      "raw_link": "f_bsnsAncmBtinSituListForm_view('025137','ancmIng'); return false;",
+      "attachments": [],
+      "ancm_id": "025137",
+      "ancm_prg": "ancmIng"
+    },
+    {
+      "tab": "접수중",
+      "page_num": 1,
+      "org": "기후에너지환경부",
+      "agency": "한국에너지공단",
+      "title": "2026년도 4차 「전력정보화 및 정책지원사업 (재생에너지 분야)」 과제 공고",
+      "ancm_no": "기후에너지환경부 공고 제2026 - 1081호",
+      "ancm_date": "2026-12-03",
+      "status": "공고접수중",
+      "type": "지정공모",
+      "detail_url": null,
+      "raw_link": "f_bsnsAncmBtinSituListForm_view('025077','ancmIng'); return false;",
+      "attachments": [],
+      "ancm_id": "025077",
+      "ancm_prg": "ancmIng"
     },
     {
       "tab": "접수중",
@@ -183,7 +231,7 @@
     },
     {
       "tab": "접수중",
-      "page_num": 1,
+      "page_num": 2,
       "org": "과학기술정보통신부",
       "agency": "한국연구재단",
       "title": "2027년도 1차 개인기초연구(핵심연구(한우물파기 기초연구)) 신규과제 공모",
@@ -199,7 +247,7 @@
     },
     {
       "tab": "접수중",
-      "page_num": 1,
+      "page_num": 2,
       "org": "과학기술정보통신부",
       "agency": "한국연구재단",
       "title": "2027년도 1차 개인기초연구(핵심연구(도약형)) 신규과제 공모",
