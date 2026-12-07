@@ -1,10 +1,42 @@
 {
-  "updated_at": "2026-12-06 11:17 KST",
+  "updated_at": "2026-12-07 11:28 KST",
   "tabs": [
     "접수예정",
     "접수중"
   ],
   "items": [
+    {
+      "tab": "접수예정",
+      "page_num": 1,
+      "org": "과학기술정보통신부",
+      "agency": "정보통신산업진흥원",
+      "title": "2027년 「AX실증밸리조성(R&D) 」사업 신규지원대상 과제 통합 공고",
+      "ancm_no": "과학기술정보통신부 공고 제2026-1135호",
+      "ancm_date": "2026-12-07",
+      "status": "공고예고",
+      "type": "자유공모,지정공모",
+      "detail_url": null,
+      "raw_link": "f_bsnsAncmBtinSituListForm_view('025157','ancmPre'); return false;",
+      "attachments": [],
+      "ancm_id": "025157",
+      "ancm_prg": "ancmPre"
+    },
+    {
+      "tab": "접수예정",
+      "page_num": 1,
+      "org": "농촌진흥청",
+      "agency": "농촌진흥청",
+      "title": "2027년도 농촌진흥청 농업과학기술 연구개발사업 신규과제 1차공모",
+      "ancm_no": "RD_2026_001",
+      "ancm_date": "2026-12-07",
+      "status": "공고예고",
+      "type": "지정공모,품목지정공모",
+      "detail_url": null,
+      "raw_link": "f_bsnsAncmBtinSituListForm_view('025097','ancmPre'); return false;",
+      "attachments": [],
+      "ancm_id": "025097",
+      "ancm_prg": "ancmPre"
+    },
     {
       "tab": "접수예정",
       "page_num": 1,
