@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 11:28 KST",
+  "updated_at": "2026-12-08 16:04 KST",
   "tabs": [
     "접수예정",
     "접수중"
@@ -8,7 +8,7 @@
     {
       "tab": "접수예정",
       "page_num": 1,
-      "org": "과학기술정보통신부",
+      "org": "다부처",
       "agency": "정보통신산업진흥원",
       "title": "2027년 「AX실증밸리조성(R&D) 」사업 신규지원대상 과제 통합 공고",
       "ancm_no": "과학기술정보통신부 공고 제2026-1135호",
@@ -19,38 +19,6 @@
       "raw_link": "f_bsnsAncmBtinSituListForm_view('025157','ancmPre'); return false;",
       "attachments": [],
       "ancm_id": "025157",
-      "ancm_prg": "ancmPre"
-    },
-    {
-      "tab": "접수예정",
-      "page_num": 1,
-      "org": "농촌진흥청",
-      "agency": "농촌진흥청",
-      "title": "2027년도 농촌진흥청 농업과학기술 연구개발사업 신규과제 1차공모",
-      "ancm_no": "RD_2026_001",
-      "ancm_date": "2026-12-07",
-      "status": "공고예고",
-      "type": "지정공모,품목지정공모",
-      "detail_url": null,
-      "raw_link": "f_bsnsAncmBtinSituListForm_view('025097','ancmPre'); return false;",
-      "attachments": [],
-      "ancm_id": "025097",
-      "ancm_prg": "ancmPre"
-    },
-    {
-      "tab": "접수예정",
-      "page_num": 1,
-      "org": "과학기술정보통신부",
-      "agency": "재단법인 국가신약개발재단",
-      "title": "공고 테스트",
-      "ancm_no": "DD_2026_001",
-      "ancm_date": "2026-11-01",
-      "status": "공고예고",
-      "type": "자유공모",
-      "detail_url": null,
-      "raw_link": "f_bsnsAncmBtinSituListForm_view('023737','ancmPre'); return false;",
-      "attachments": [],
-      "ancm_id": "023737",
       "ancm_prg": "ancmPre"
     },
     {
@@ -68,6 +36,22 @@
       "attachments": [],
       "ancm_id": "017852",
       "ancm_prg": "ancmPre"
+    },
+    {
+      "tab": "접수중",
+      "page_num": 1,
+      "org": "농촌진흥청",
+      "agency": "농촌진흥청",
+      "title": "2027년도 농촌진흥청 농업과학기술 연구개발사업 신규과제 1차공모",
+      "ancm_no": "제2026-289호",
+      "ancm_date": "2026-12-07",
+      "status": "공고접수중",
+      "type": "지정공모,품목지정공모",
+      "detail_url": null,
+      "raw_link": "f_bsnsAncmBtinSituListForm_view('025097','ancmIng'); return false;",
+      "attachments": [],
+      "ancm_id": "025097",
+      "ancm_prg": "ancmIng"
     },
     {
       "tab": "접수중",
@@ -215,7 +199,7 @@
     },
     {
       "tab": "접수중",
-      "page_num": 1,
+      "page_num": 2,
       "org": "과학기술정보통신부",
       "agency": "한국연구재단",
       "title": "2027년도 1차 개인기초연구(핵심연구(유형B)) 신규과제 공모",
