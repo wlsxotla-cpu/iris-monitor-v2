@@ -1,10 +1,26 @@
 {
-  "updated_at": "2026-12-08 16:04 KST",
+  "updated_at": "2026-12-09 14:39 KST",
   "tabs": [
     "접수예정",
     "접수중"
   ],
   "items": [
+    {
+      "tab": "접수예정",
+      "page_num": 1,
+      "org": "과학기술정보통신부",
+      "agency": "한국연구재단",
+      "title": "2026년도 국제협력 분야 정책연구과제 (글로벌 R&D의 지속가능성 확보를 위한 신규 사업모델 기획 연구) 공모",
+      "ancm_no": "NR_2026_096",
+      "ancm_date": "2026-12-09",
+      "status": "공고예고",
+      "type": "자유공모",
+      "detail_url": null,
+      "raw_link": "f_bsnsAncmBtinSituListForm_view('025237','ancmPre'); return false;",
+      "attachments": [],
+      "ancm_id": "025237",
+      "ancm_prg": "ancmPre"
+    },
     {
       "tab": "접수예정",
       "page_num": 1,
@@ -40,6 +56,22 @@
     {
       "tab": "접수중",
       "page_num": 1,
+      "org": "과학기술정보통신부",
+      "agency": "한국산업기술기획평가원",
+      "title": "범부처 신속대응R&D KEIT 전담 지정 과제",
+      "ancm_no": "KT_2026_010",
+      "ancm_date": "2026-12-08",
+      "status": "공고접수중",
+      "type": "자유공모",
+      "detail_url": null,
+      "raw_link": "f_bsnsAncmBtinSituListForm_view('025217','ancmIng'); return false;",
+      "attachments": [],
+      "ancm_id": "025217",
+      "ancm_prg": "ancmIng"
+    },
+    {
+      "tab": "접수중",
+      "page_num": 1,
       "org": "농촌진흥청",
       "agency": "농촌진흥청",
       "title": "2027년도 농촌진흥청 농업과학기술 연구개발사업 신규과제 1차공모",
@@ -51,22 +83,6 @@
       "raw_link": "f_bsnsAncmBtinSituListForm_view('025097','ancmIng'); return false;",
       "attachments": [],
       "ancm_id": "025097",
-      "ancm_prg": "ancmIng"
-    },
-    {
-      "tab": "접수중",
-      "page_num": 1,
-      "org": "다부처",
-      "agency": "범부처재생의료기술개발사업단",
-      "title": "TEST",
-      "ancm_no": "제2026-02호",
-      "ancm_date": "2026-12-04",
-      "status": "공고접수중",
-      "type": "품목지정공모",
-      "detail_url": null,
-      "raw_link": "f_bsnsAncmBtinSituListForm_view('025038','ancmIng'); return false;",
-      "attachments": [],
-      "ancm_id": "025038",
       "ancm_prg": "ancmIng"
     },
     {
