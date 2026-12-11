@@ -1,26 +1,10 @@
 {
-  "updated_at": "2026-12-10 18:29 KST",
+  "updated_at": "2026-12-11 19:53 KST",
   "tabs": [
     "접수예정",
     "접수중"
   ],
   "items": [
-    {
-      "tab": "접수예정",
-      "page_num": 1,
-      "org": "과학기술정보통신부",
-      "agency": "한국연구재단",
-      "title": "2026년도 국제협력 분야 정책연구과제 (글로벌 R&D의 지속가능성 확보를 위한 신규 사업모델 기획 연구) 공모",
-      "ancm_no": "NR_2026_096",
-      "ancm_date": "2026-12-10",
-      "status": "공고예고",
-      "type": "자유공모",
-      "detail_url": null,
-      "raw_link": "f_bsnsAncmBtinSituListForm_view('025237','ancmPre'); return false;",
-      "attachments": [],
-      "ancm_id": "025237",
-      "ancm_prg": "ancmPre"
-    },
     {
       "tab": "접수예정",
       "page_num": 1,
@@ -52,6 +36,38 @@
       "attachments": [],
       "ancm_id": "017852",
       "ancm_prg": "ancmPre"
+    },
+    {
+      "tab": "접수중",
+      "page_num": 1,
+      "org": "다부처",
+      "agency": "범부처재생의료기술개발사업단",
+      "title": "TEST",
+      "ancm_no": "제2026-02호",
+      "ancm_date": "2026-12-11",
+      "status": "공고접수중",
+      "type": "품목지정공모",
+      "detail_url": null,
+      "raw_link": "f_bsnsAncmBtinSituListForm_view('025038','ancmIng'); return false;",
+      "attachments": [],
+      "ancm_id": "025038",
+      "ancm_prg": "ancmIng"
+    },
+    {
+      "tab": "접수중",
+      "page_num": 1,
+      "org": "과학기술정보통신부",
+      "agency": "한국연구재단",
+      "title": "2026년도 국제협력 분야 정책연구과제 (글로벌 R&D의 지속가능성 확보를 위한 신규 사업모델 기획 연구) 공모",
+      "ancm_no": "NR_2026_096",
+      "ancm_date": "2026-12-10",
+      "status": "공고접수중",
+      "type": "자유공모",
+      "detail_url": null,
+      "raw_link": "f_bsnsAncmBtinSituListForm_view('025237','ancmIng'); return false;",
+      "attachments": [],
+      "ancm_id": "025237",
+      "ancm_prg": "ancmIng"
     },
     {
       "tab": "접수중",
@@ -115,22 +131,6 @@
       "raw_link": "f_bsnsAncmBtinSituListForm_view('024937','ancmIng'); return false;",
       "attachments": [],
       "ancm_id": "024937",
-      "ancm_prg": "ancmIng"
-    },
-    {
-      "tab": "접수중",
-      "page_num": 1,
-      "org": "과학기술정보통신부",
-      "agency": "한국연구재단",
-      "title": "2027년도 리더연구 후속과제 공모",
-      "ancm_no": "NR_2026_092",
-      "ancm_date": "2026-11-09",
-      "status": "공고접수중",
-      "type": "자유공모",
-      "detail_url": null,
-      "raw_link": "f_bsnsAncmBtinSituListForm_view('024777','ancmIng'); return false;",
-      "attachments": [],
-      "ancm_id": "024777",
       "ancm_prg": "ancmIng"
     },
     {

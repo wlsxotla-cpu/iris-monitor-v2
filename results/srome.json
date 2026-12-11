@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 18:29 KST",
+  "updated_at": "2026-12-11 19:53 KST",
   "items": [
     {
       "category": "수요조사",
@@ -8,7 +8,7 @@
       "plan_year": "2026",
       "period": "2026-10-16 09:00 ~ 2026-12-31 23:59",
       "notice_date": "2026-10-16",
-      "dday": "D-21",
+      "dday": "D-20",
       "detail_id": null,
       "detail_url": null
     },
@@ -19,7 +19,7 @@
       "plan_year": "2026",
       "period": "2026-12-04 09:00 ~ 2026-12-14 23:59",
       "notice_date": "2026-12-02",
-      "dday": "D-4",
+      "dday": "D-3",
       "detail_id": null,
       "detail_url": null
     },
@@ -30,7 +30,7 @@
       "plan_year": "2026",
       "period": "2026-12-08 09:00 ~ 2026-12-14 18:00",
       "notice_date": "2026-12-05",
-      "dday": "D-4",
+      "dday": "D-3",
       "detail_id": null,
       "detail_url": null
     },
@@ -41,7 +41,7 @@
       "plan_year": "2026",
       "period": "2026-12-07 09:00 ~ 2026-12-14 23:59",
       "notice_date": "2026-12-07",
-      "dday": "D-4",
+      "dday": "D-3",
       "detail_id": null,
       "detail_url": null
     },
@@ -52,7 +52,29 @@
       "plan_year": "2026",
       "period": "2026-12-08 09:00 ~ 2026-12-14 16:00",
       "notice_date": "2026-12-07",
-      "dday": "D-4",
+      "dday": "D-3",
+      "detail_id": null,
+      "detail_url": null
+    },
+    {
+      "category": "인터넷공시",
+      "status": "접수중",
+      "title": "2027년 소재부품기술개발사업 신규기획과제(1차) 인터넷 공시 및 공청회",
+      "plan_year": "2026",
+      "period": "2026-12-11 09:00 ~ 2026-12-17 18:00",
+      "notice_date": "2026-12-10",
+      "dday": "D-6",
+      "detail_id": null,
+      "detail_url": null
+    },
+    {
+      "category": "인터넷공시",
+      "status": "접수중",
+      "title": "국가 대륙붕 탐사 데이터레이크 및 해양탐사 특화 AI 기반모델 구축사업 기획대상과제 인터넷공시",
+      "plan_year": "2026",
+      "period": "2026-12-11 09:00 ~ 2026-12-18 18:00",
+      "notice_date": "2026-12-10",
+      "dday": "D-7",
       "detail_id": null,
       "detail_url": null
     },
@@ -63,7 +85,7 @@
       "plan_year": "2026",
       "period": "2026-12-08 09:00 ~ 2026-12-22 23:59",
       "notice_date": "2026-12-08",
-      "dday": "D-12",
+      "dday": "D-11",
       "detail_id": null,
       "detail_url": null
     }
