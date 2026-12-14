@@ -1,10 +1,26 @@
 {
-  "updated_at": "2026-12-13 18:05 KST",
+  "updated_at": "2026-12-14 18:28 KST",
   "tabs": [
     "접수예정",
     "접수중"
   ],
   "items": [
+    {
+      "tab": "접수예정",
+      "page_num": 1,
+      "org": "과학기술정보통신부",
+      "agency": "한국연구재단",
+      "title": "test",
+      "ancm_no": "NR_2026_095",
+      "ancm_date": "2026-12-14",
+      "status": "공고예고",
+      "type": "분야공모",
+      "detail_url": null,
+      "raw_link": "f_bsnsAncmBtinSituListForm_view('024998','ancmPre'); return false;",
+      "attachments": [],
+      "ancm_id": "024998",
+      "ancm_prg": "ancmPre"
+    },
     {
       "tab": "접수예정",
       "page_num": 1,
@@ -36,22 +52,6 @@
       "attachments": [],
       "ancm_id": "017852",
       "ancm_prg": "ancmPre"
-    },
-    {
-      "tab": "접수중",
-      "page_num": 1,
-      "org": "다부처",
-      "agency": "범부처재생의료기술개발사업단",
-      "title": "TEST",
-      "ancm_no": "제2026-02호",
-      "ancm_date": "2026-12-11",
-      "status": "공고접수중",
-      "type": "품목지정공모",
-      "detail_url": null,
-      "raw_link": "f_bsnsAncmBtinSituListForm_view('025038','ancmIng'); return false;",
-      "attachments": [],
-      "ancm_id": "025038",
-      "ancm_prg": "ancmIng"
     },
     {
       "tab": "접수중",

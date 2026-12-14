@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 18:05 KST",
+  "updated_at": "2026-12-14 18:28 KST",
   "items": [
     {
       "category": "수요조사",
@@ -8,29 +8,7 @@
       "plan_year": "2026",
       "period": "2026-10-16 09:00 ~ 2026-12-31 23:59",
       "notice_date": "2026-10-16",
-      "dday": "D-18",
-      "detail_id": null,
-      "detail_url": null
-    },
-    {
-      "category": "인터넷공시",
-      "status": "접수중",
-      "title": "2027년도 바이오헬스분야(바이오/의료기기·헬스케어) 산업기술 R&D 기획대상과제 인터넷공시",
-      "plan_year": "2026",
-      "period": "2026-12-04 09:00 ~ 2026-12-14 23:59",
-      "notice_date": "2026-12-02",
-      "dday": "D-1",
-      "detail_id": null,
-      "detail_url": null
-    },
-    {
-      "category": "인터넷공시",
-      "status": "접수중",
-      "title": "2027년도 도시가스 수소혼입 지역실증 및 안전기술 개발사업(R&D) 기획대상과제 인터넷 공시",
-      "plan_year": "2026",
-      "period": "2026-12-08 09:00 ~ 2026-12-14 18:00",
-      "notice_date": "2026-12-05",
-      "dday": "D-1",
+      "dday": "D-17",
       "detail_id": null,
       "detail_url": null
     },
@@ -41,18 +19,7 @@
       "plan_year": "2026",
       "period": "2026-12-07 09:00 ~ 2026-12-14 23:59",
       "notice_date": "2026-12-07",
-      "dday": "D-1",
-      "detail_id": null,
-      "detail_url": null
-    },
-    {
-      "category": "인터넷공시",
-      "status": "접수중",
-      "title": "AI 자율해체 통합플랫폼 구축을 통한 희토류 및 핵심광물 재자원화 기술개발사업 기획대상과제 인터넷공시",
-      "plan_year": "2026",
-      "period": "2026-12-08 09:00 ~ 2026-12-14 16:00",
-      "notice_date": "2026-12-07",
-      "dday": "D-1",
+      "dday": "D-0",
       "detail_id": null,
       "detail_url": null
     },
@@ -63,7 +30,7 @@
       "plan_year": "2026",
       "period": "2026-12-11 09:00 ~ 2026-12-17 18:00",
       "notice_date": "2026-12-10",
-      "dday": "D-4",
+      "dday": "D-3",
       "detail_id": null,
       "detail_url": null
     },
@@ -74,7 +41,29 @@
       "plan_year": "2026",
       "period": "2026-12-11 09:00 ~ 2026-12-18 18:00",
       "notice_date": "2026-12-10",
-      "dday": "D-5",
+      "dday": "D-4",
+      "detail_id": null,
+      "detail_url": null
+    },
+    {
+      "category": "인터넷공시",
+      "status": "접수중",
+      "title": "2027년 디자인산업기술개발사업  신규 기획과제 인터넷공시",
+      "plan_year": "2026",
+      "period": "2026-12-14 09:00 ~ 2026-12-20 18:00",
+      "notice_date": "2026-12-14",
+      "dday": "D-6",
+      "detail_id": null,
+      "detail_url": null
+    },
+    {
+      "category": "인터넷공시",
+      "status": "접수중",
+      "title": "2027년 화학공정 분야 「K-화학산업 대전환 혁신 기술개발사업」 신규 기획 대상과제 인터넷공시",
+      "plan_year": "2026",
+      "period": "2026-12-14 09:00 ~ 2026-12-21 18:00",
+      "notice_date": "2026-12-14",
+      "dday": "D-7",
       "detail_id": null,
       "detail_url": null
     },
@@ -85,7 +74,7 @@
       "plan_year": "2026",
       "period": "2026-12-08 09:00 ~ 2026-12-22 23:59",
       "notice_date": "2026-12-08",
-      "dday": "D-9",
+      "dday": "D-8",
       "detail_id": null,
       "detail_url": null
     }
