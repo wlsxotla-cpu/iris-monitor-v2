@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 00:22 KST",
+  "updated_at": "2026-12-16 18:29 KST",
   "tabs": [
     "접수예정",
     "접수중"
@@ -84,6 +84,22 @@
       "attachments": [],
       "ancm_id": "017852",
       "ancm_prg": "ancmPre"
+    },
+    {
+      "tab": "접수중",
+      "page_num": 1,
+      "org": "산업통상부",
+      "agency": "한국산업기술진흥원",
+      "title": "2027년도 스케일업 기술사업화 프로그램 2단계(R&D지원)  신규과제 공고",
+      "ancm_no": "산업통상부 공고 제2026-753호",
+      "ancm_date": "2026-12-16",
+      "status": "공고접수중",
+      "type": "자유공모",
+      "detail_url": null,
+      "raw_link": "f_bsnsAncmBtinSituListForm_view('025337','ancmIng'); return false;",
+      "attachments": [],
+      "ancm_id": "025337",
+      "ancm_prg": "ancmIng"
     },
     {
       "tab": "접수중",
