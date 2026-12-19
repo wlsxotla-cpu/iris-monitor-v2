@@ -1,26 +1,10 @@
 {
-  "updated_at": "2026-12-18 09:29 KST",
+  "updated_at": "2026-12-19 09:24 KST",
   "tabs": [
     "접수예정",
     "접수중"
   ],
   "items": [
-    {
-      "tab": "접수예정",
-      "page_num": 1,
-      "org": "기후에너지환경부",
-      "agency": "한국환경산업기술원",
-      "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고",
-      "ancm_no": "KE_2026_003",
-      "ancm_date": "2026-12-18",
-      "status": "공고예고",
-      "type": "자유공모,지정공모,품목지정공모",
-      "detail_url": null,
-      "raw_link": "f_bsnsAncmBtinSituListForm_view('025417','ancmPre'); return false;",
-      "attachments": [],
-      "ancm_id": "025417",
-      "ancm_prg": "ancmPre"
-    },
     {
       "tab": "접수예정",
       "page_num": 1,
@@ -84,6 +68,38 @@
       "attachments": [],
       "ancm_id": "017852",
       "ancm_prg": "ancmPre"
+    },
+    {
+      "tab": "접수중",
+      "page_num": 1,
+      "org": "기후에너지환경부",
+      "agency": "한국환경산업기술원",
+      "title": "2027년도 환경기술개발사업 신규과제 추진계획 공고",
+      "ancm_no": "기후에너지환경부 공고 제2026-1129호",
+      "ancm_date": "2026-12-18",
+      "status": "공고접수중",
+      "type": "자유공모,지정공모,품목지정공모",
+      "detail_url": null,
+      "raw_link": "f_bsnsAncmBtinSituListForm_view('025417','ancmIng'); return false;",
+      "attachments": [],
+      "ancm_id": "025417",
+      "ancm_prg": "ancmIng"
+    },
+    {
+      "tab": "접수중",
+      "page_num": 1,
+      "org": "산업통상부",
+      "agency": "한국산업기술진흥원",
+      "title": "2027년 CVC대중견중소기업협력(R&D) 2단계 사업 공고",
+      "ancm_no": "산업통상부 공고 제2026-758호",
+      "ancm_date": "2026-12-18",
+      "status": "공고접수중",
+      "type": "자유공모",
+      "detail_url": null,
+      "raw_link": "f_bsnsAncmBtinSituListForm_view('024957','ancmIng'); return false;",
+      "attachments": [],
+      "ancm_id": "024957",
+      "ancm_prg": "ancmIng"
     },
     {
       "tab": "접수중",
