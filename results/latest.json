@@ -1,10 +1,26 @@
 {
-  "updated_at": "2026-12-31 10:41 KST",
+  "updated_at": "2027-01-01 10:53 KST",
   "tabs": [
     "접수예정",
     "접수중"
   ],
   "items": [
+    {
+      "tab": "접수예정",
+      "page_num": 1,
+      "org": "과학기술정보통신부",
+      "agency": "한국연구재단",
+      "title": "test",
+      "ancm_no": "NR_2026_099",
+      "ancm_date": "2026-12-31",
+      "status": "공고예고",
+      "type": "자유공모",
+      "detail_url": null,
+      "raw_link": "f_bsnsAncmBtinSituListForm_view('026197','ancmPre'); return false;",
+      "attachments": [],
+      "ancm_id": "026197",
+      "ancm_prg": "ancmPre"
+    },
     {
       "tab": "접수예정",
       "page_num": 1,
@@ -151,7 +167,7 @@
     },
     {
       "tab": "접수예정",
-      "page_num": 1,
+      "page_num": 2,
       "org": "해양수산부",
       "agency": "해양수산과학기술진흥원",
       "title": "2027년도 해양생태계 신속 관측 및 정밀 진단 기술 개발 사업 신규과제 선정계획 공고",
@@ -311,7 +327,7 @@
     },
     {
       "tab": "접수예정",
-      "page_num": 2,
+      "page_num": 3,
       "org": "해양수산부",
       "agency": "해양수산과학기술진흥원",
       "title": "2027년도 「연안·하구유입 해양쓰레기 확산방지 및 통합관리 기술개발」 사업 신규과제 선정계획 공고",
@@ -471,7 +487,7 @@
     },
     {
       "tab": "접수예정",
-      "page_num": 3,
+      "page_num": 4,
       "org": "과학기술정보통신부",
       "agency": "한국연구재단",
       "title": "2027년도 미래연구센터(FRC-R) 신규과제 공모",
@@ -627,22 +643,6 @@
       "raw_link": "f_bsnsAncmBtinSituListForm_view('025377','ancmPre'); return false;",
       "attachments": [],
       "ancm_id": "025377",
-      "ancm_prg": "ancmPre"
-    },
-    {
-      "tab": "접수예정",
-      "page_num": 4,
-      "org": "과학기술정보통신부",
-      "agency": "한국연구재단",
-      "title": "test",
-      "ancm_no": "NR_2026_095",
-      "ancm_date": "2026-12-14",
-      "status": "공고예고",
-      "type": "분야공모",
-      "detail_url": null,
-      "raw_link": "f_bsnsAncmBtinSituListForm_view('024998','ancmPre'); return false;",
-      "attachments": [],
-      "ancm_id": "024998",
       "ancm_prg": "ancmPre"
     },
     {
@@ -952,22 +952,6 @@
     {
       "tab": "접수중",
       "page_num": 2,
-      "org": "기후에너지환경부",
-      "agency": "한국환경산업기술원",
-      "title": "TSET",
-      "ancm_no": "KE_2026_002",
-      "ancm_date": "2026-12-18",
-      "status": "공고접수중",
-      "type": "지정공모",
-      "detail_url": null,
-      "raw_link": "f_bsnsAncmBtinSituListForm_view('025358','ancmIng'); return false;",
-      "attachments": [],
-      "ancm_id": "025358",
-      "ancm_prg": "ancmIng"
-    },
-    {
-      "tab": "접수중",
-      "page_num": 2,
       "org": "산업통상부",
       "agency": "한국산업기술진흥원",
       "title": "2027년 CVC대중견중소기업협력(R&D) 2단계 사업 공고",
@@ -983,7 +967,7 @@
     },
     {
       "tab": "접수중",
-      "page_num": 3,
+      "page_num": 2,
       "org": "산업통상부",
       "agency": "한국산업기술진흥원",
       "title": "2027년도 스케일업 기술사업화 프로그램 2단계(R&D지원)  신규과제 공고",
@@ -995,6 +979,22 @@
       "raw_link": "f_bsnsAncmBtinSituListForm_view('025337','ancmIng'); return false;",
       "attachments": [],
       "ancm_id": "025337",
+      "ancm_prg": "ancmIng"
+    },
+    {
+      "tab": "접수중",
+      "page_num": 3,
+      "org": "과학기술정보통신부",
+      "agency": "한국연구재단",
+      "title": "test",
+      "ancm_no": "NR_2026_095",
+      "ancm_date": "2026-12-14",
+      "status": "공고접수중",
+      "type": "분야공모",
+      "detail_url": null,
+      "raw_link": "f_bsnsAncmBtinSituListForm_view('024998','ancmIng'); return false;",
+      "attachments": [],
+      "ancm_id": "024998",
       "ancm_prg": "ancmIng"
     },
     {
@@ -1054,7 +1054,7 @@
       "ancm_no": "IT_2026_001",
       "ancm_date": "2026-07-28",
       "status": "공고접수중",
-      "type": "분야공모,자유공모",
+      "type": "자유공모",
       "detail_url": null,
       "raw_link": "f_bsnsAncmBtinSituListForm_view('017852','ancmIng'); return false;",
       "attachments": [],
